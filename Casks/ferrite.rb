@@ -1,6 +1,6 @@
 cask "ferrite" do
-  version "0.1.2"
-  sha256 "797167eb8030f8d148dc39beb63e5e9bc18261e20d09fbd1a8b6b6620f01fbc2"
+  version "0.1.3"
+  sha256 "d1c02e8b2fac85ced6f2191535fc71d49b69d16d2036414285f3d2be1a97012e"
 
   url "https://github.com/connor-brooks98/ferrite/releases/download/v#{version}/Ferrite-#{version}.dmg"
   name "Ferrite"
